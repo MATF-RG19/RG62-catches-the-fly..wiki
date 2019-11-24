@@ -4,7 +4,7 @@
 
 -Postavljeno bazicno osvetljenje
 
-![Mreza](file:///home/user/Pictures/Mreza.png)
+![Mreza](https://github.com/MATF-RG19/RG62-catches-the-fly./blob/master/Pictures/Mreza.png?raw=true)
 
 **Plan za sledecu nedelju**:
 
