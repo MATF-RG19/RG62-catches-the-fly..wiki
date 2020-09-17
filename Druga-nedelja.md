@@ -4,7 +4,7 @@
 
 Kreirane su klase koje reprezentuju igraca i platforme, podeseno osvetljenje i prozor.
 
-(https://github.com/MATF-RG19/RG62-catches-the-fly./blob/master/Pictures/Week_2.png?raw=true)
+![prtscrn](https://github.com/MATF-RG19/RG62-catches-the-fly./blob/master/Pictures/Week_2.png?raw=true)
 
 **Plan za sledecu nedelju**:
 
